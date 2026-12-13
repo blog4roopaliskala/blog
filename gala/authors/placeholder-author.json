@@ -2,9 +2,11 @@
   "schemaId": "urn:gala:schema:author:2.0.0",
   "schemaVersion": "2.0.0",
   "id": "01a1a596-8982-7cd2-b42e-cced8a8c1cdb",
-  "displayName": "roopaliskala",
-  "biography": "",
+  "displayName": "Roopali Verma",
+  "biography": "Engineer, professional artist, art teacher/educator, Certified Therapeutic Art Life Coach, Certified Behavioral Art Therapist, Certified Happiness Life Coach, and CBT Diploma holder. Teaches kids and adults across ages 3 to 100 in classical, contemporary, and traditional Indian folk art styles - including watercolor, acrylic, oil, charcoal, mandala, Lippan, Pichwai, and Warli. Combines art instruction with therapeutic art techniques for emotional expression, wellness, and healing, including working with individuals who have special needs.",
   "links": [],
   "localized": [],
-  "extensions": {}
+  "extensions": {
+    "com.galascribe.former-names": ["roopaliskala"]
+  }
 }
