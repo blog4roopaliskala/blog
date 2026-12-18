@@ -13,6 +13,9 @@ tags:
   - portfolio
   - serious study
 status: draft
+publishAfter: '2027-03-04'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: from-casual-drawing-to-serious-art-study
 redirects: []

@@ -13,6 +13,9 @@ tags:
   - motivation
   - new year
 status: draft
+publishAfter: '2027-01-07'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: why-people-put-off-art-classes
 redirects: []

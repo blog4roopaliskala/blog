@@ -13,6 +13,9 @@ tags:
   - class length
   - kids art
 status: draft
+publishAfter: '2027-01-26'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: start-small-or-invest-in-art-classes
 redirects: []

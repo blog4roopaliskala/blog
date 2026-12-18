@@ -13,6 +13,9 @@ tags:
   - policies
   - quality
 status: draft
+publishAfter: '2027-01-28'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: questions-to-ask-before-signing-up-art-class
 redirects: []

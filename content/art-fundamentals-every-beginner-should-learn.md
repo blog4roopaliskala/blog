@@ -13,6 +13,9 @@ tags:
   - beginners
   - skills
 status: draft
+publishAfter: '2027-02-16'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: art-fundamentals-every-beginner-should-learn
 redirects: []

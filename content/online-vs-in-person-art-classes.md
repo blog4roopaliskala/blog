@@ -12,6 +12,9 @@ tags:
   - online vs in-person
   - learning
 status: draft
+publishAfter: '2027-02-02'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: online-vs-in-person-art-classes
 redirects: []

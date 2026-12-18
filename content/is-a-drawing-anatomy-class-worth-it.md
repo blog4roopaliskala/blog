@@ -13,6 +13,9 @@ tags:
   - figure drawing
   - portraits
 status: draft
+publishAfter: '2027-03-02'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: is-a-drawing-anatomy-class-worth-it
 redirects: []

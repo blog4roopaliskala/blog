@@ -13,6 +13,9 @@ tags:
   - quality
   - schedule
 status: draft
+publishAfter: '2027-02-11'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: what-to-look-for-in-an-adult-art-class
 redirects: []

@@ -13,6 +13,9 @@ tags:
   - portfolio
   - college
 status: draft
+publishAfter: '2027-02-09'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: art-classes-for-teens-fremont-newark
 redirects: []

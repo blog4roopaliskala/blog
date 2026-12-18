@@ -13,6 +13,9 @@ tags:
   - age
   - curriculum
 status: draft
+publishAfter: '2026-12-29'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: best-age-to-start-art-classes
 redirects: []

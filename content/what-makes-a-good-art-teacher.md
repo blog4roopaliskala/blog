@@ -13,6 +13,9 @@ tags:
   - quality
   - credentials
 status: draft
+publishAfter: '2027-02-04'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: what-makes-a-good-art-teacher
 redirects: []

@@ -13,6 +13,9 @@ tags:
   - group classes
   - social
 status: draft
+publishAfter: '2027-02-18'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: can-group-art-classes-help-you-make-friends
 redirects: []

@@ -13,6 +13,9 @@ tags:
   - art classes
   - Fremont
 status: draft
+publishAfter: '2026-12-22'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: how-much-do-art-classes-cost-fremont-newark
 redirects: []

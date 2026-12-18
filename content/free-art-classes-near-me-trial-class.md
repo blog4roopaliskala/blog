@@ -13,6 +13,9 @@ tags:
   - art classes
   - beginners
 status: draft
+publishAfter: '2026-12-24'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: free-art-classes-near-me-trial-class
 redirects: []

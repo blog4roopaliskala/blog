@@ -13,6 +13,9 @@ tags:
   - drawing
   - teacher
 status: draft
+publishAfter: '2027-02-23'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: can-you-learn-to-draw-without-classes
 redirects: []

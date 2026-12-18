@@ -13,6 +13,9 @@ tags:
   - progress
   - practice
 status: draft
+publishAfter: '2027-02-25'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: how-long-does-it-take-to-get-good-at-drawing
 redirects: []

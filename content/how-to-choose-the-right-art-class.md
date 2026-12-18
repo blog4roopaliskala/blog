@@ -13,6 +13,9 @@ tags:
   - goals
   - levels
 status: draft
+publishAfter: '2027-01-14'
+announcement: suppressed
+newsletter: ineligible
 createdAt: '2026-12-18T07:44:26.607Z'
 slug: how-to-choose-the-right-art-class
 redirects: []
