@@ -1,24 +1,25 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: '2.0.0'
+schemaVersion: 2.0.0
 id: 01a2881c-01ef-7405-b67b-8db84f5fc77c
 kind: article
 title: How much do art classes cost in Fremont and Newark?
-description: Monthly tuition, the registration fee and the deposit at a Bay Area art studio, for kids and for adults.
+description: Monthly tuition, the registration fee and the deposit at a Bay Area art
+  studio, for kids and for adults.
 language: en-US
 authors:
-  - 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
+- 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
 tags:
-  - pricing
-  - art classes
-  - Fremont
-status: draft
-publishAfter: '2026-12-22'
-announcement: suppressed
-newsletter: ineligible
+- pricing
+- art classes
+- Fremont
+status: published
 createdAt: '2026-12-18T07:44:26.607Z'
+publishedAt: '2026-12-22T08:07:43.907Z'
 slug: how-much-do-art-classes-cost-fremont-newark
 redirects: []
+newsletter: ineligible
+announcement: suppressed
 extensions: {}
 ---
 At our studios in Newark and Fremont, weekly art classes cost $160 a month for kids in a 60-minute class, $200 a month for kids in a 90-minute class, and $220 a month for adults, who always have 90-minute classes. There is also a one-time $40 registration fee. Cost is the first question for most families, so here is every number in one place.
