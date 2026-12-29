@@ -1,24 +1,25 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: '2.0.0'
+schemaVersion: 2.0.0
 id: 01a2881c-01ef-7acb-92c8-3b8053be6699
 kind: article
 title: What is the best age to start art classes?
-description: "Ages 3 to 6, 6 to 12, 12 to 15 and teens: what a child works on at each stage."
+description: 'Ages 3 to 6, 6 to 12, 12 to 15 and teens: what a child works on at each
+  stage.'
 language: en-US
 authors:
-  - 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
+- 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
 tags:
-  - kids art
-  - age
-  - curriculum
-status: draft
-publishAfter: '2026-12-29'
-announcement: suppressed
-newsletter: ineligible
+- kids art
+- age
+- curriculum
+status: published
 createdAt: '2026-12-18T07:44:26.607Z'
+publishedAt: '2026-12-29T08:05:34.090Z'
 slug: best-age-to-start-art-classes
 redirects: []
+newsletter: ineligible
+announcement: suppressed
 extensions: {}
 ---
 Children can start art classes as early as age 3, and there is no age at which it is too late. Our studio teaches children and adults ages 3 to 100, and each age group works on different skills. The best age to start is the age your child shows interest, because the class will be matched to where they are.
