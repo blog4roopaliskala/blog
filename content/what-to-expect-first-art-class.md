@@ -1,24 +1,25 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: '2.0.0'
+schemaVersion: 2.0.0
 id: 01a2881c-01ef-7a21-a938-940fd13b3c49
 kind: article
 title: What should I expect in my first art class?
-description: How a first class runs, what to bring, class size and the rules new students should know.
+description: How a first class runs, what to bring, class size and the rules new students
+  should know.
 language: en-US
 authors:
-  - 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
+- 01a1a596-8982-7cd2-b42e-cced8a8c1cdb
 tags:
-  - first class
-  - beginners
-  - etiquette
-status: draft
-publishAfter: '2026-12-31'
-announcement: suppressed
-newsletter: ineligible
+- first class
+- beginners
+- etiquette
+status: published
 createdAt: '2026-12-18T07:44:26.607Z'
+publishedAt: '2026-12-31T10:10:14.177Z'
 slug: what-to-expect-first-art-class
 redirects: []
+newsletter: ineligible
+announcement: suppressed
 extensions: {}
 ---
 In your first class at our studio you will meet the teachers, work in a small group and take a real class. Feeling a little nervous before a first class is normal. Here is how a first visit goes, from booking to your second week, so nothing is a surprise.
